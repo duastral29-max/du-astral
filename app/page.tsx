@@ -123,7 +123,7 @@ export default function HomePage() {
             className="w-full h-full object-cover object-center opacity-90 scale-[1.08] origin-center"
             poster="/hero-bg.png"
           >
-            <source src="/hero-video-opt.mp4" type="video/mp4" />
+            <source src="/hero-video-opt.mp4?v=2" type="video/mp4" />
           </video>
         </div>
 
