@@ -104,12 +104,12 @@ export default function ContactPage() {
                 <label className="text-[10px] font-black tracking-[0.2em] uppercase text-[#888] block mb-2">Industry / Sector</label>
                 <select className="w-full border border-[#e8e8e8] bg-white px-5 py-4 text-[13px] text-[#111] outline-none focus:border-[#F8991C] transition-colors appearance-none">
                   <option value="">Select Industry...</option>
-                  <option>Oil & Gas</option>
-                  <option>Steel</option>
-                  <option>Power</option>
-                  <option>Refineries</option>
-                  <option>Petrochemicals</option>
-                  <option>Renewable Energy</option>
+                  <option>Cement &amp; Mineral Processing</option>
+                  <option>Steel, Aluminium &amp; Heavy Metals</option>
+                  <option>Wind &amp; Renewable Energy</option>
+                  <option>Oil &amp; Gas / Refineries &amp; Petrochemicals</option>
+                  <option>Thermal Power &amp; Captive Utilities</option>
+                  <option>Process Industries (Sugar, Fertilizer &amp; MDF)</option>
                   <option>Other</option>
                 </select>
               </div>
