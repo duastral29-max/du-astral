@@ -27,7 +27,7 @@ export default function Footer() {
               />
             </Link>
             <p className="text-[13px] text-white/50 leading-[1.8] max-w-xs">
-              Delivering engineering excellence and building a better tomorrow for industries and communities.
+              Delivering specialized mechanical, piping, structural steel, electrical, and turnaround solutions across India.
             </p>
             <div className="flex gap-3 mt-6">
               {[
@@ -149,7 +149,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-[10px] text-white/30">
-            © {new Date().getFullYear()} Du-Astral Construction Pvt. Ltd. All Rights Reserved.
+            © {new Date().getFullYear()} DU-Astral Construction &amp; Maintenance Pvt Ltd. All Rights Reserved.
           </p>
           <div className="flex gap-6 text-[10px] text-white/30">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
