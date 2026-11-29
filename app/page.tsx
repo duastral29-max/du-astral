@@ -199,22 +199,6 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Stats bottom bar */}
-        <div className="relative z-10 border-t border-white/10 bg-black/60 backdrop-blur-md">
-          <div className="max-w-[1440px] mx-auto px-8 lg:px-16 grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
-            {[
-              { val: '18+', label: 'YEARS OF EXCELLENCE' },
-              { val: '1000+', label: 'PROJECTS COMPLETED' },
-              { val: '25+', label: 'INDUSTRIES SERVED' },
-              { val: '5000+', label: 'SKILLED PROFESSIONALS' },
-            ].map((s, i) => (
-              <div key={i} className="flex items-center gap-4 px-8 py-6">
-                <span className="text-[#F8991C] font-black text-[28px] leading-none">{s.val}</span>
-                <span className="text-white/45 text-[9px] font-bold tracking-[0.18em] uppercase leading-tight">{s.label}</span>
-              </div>
-            ))}
-          </div>
-        </div>
       </header>
 
       {/* ── 2. WHO WE ARE ── */}
