@@ -74,26 +74,32 @@ const locationsData = [
 
 const detailedIndustriesData = [
   {
+    slug: 'cement-mineral-processing',
     title: 'Cement & Mineral Processing',
     scope: 'Turnkey mechanical erection of rotary kilns, multi-stage preheater towers, vertical roller mills (VRMs), ball mills, clinker coolers, and bulk material handling systems—supporting greenfield plants, modernizations, and 24/7 shutdown turnarounds.'
   },
   {
+    slug: 'steel-aluminium-heavy-metals',
     title: 'Steel, Aluminium & Heavy Metals',
     scope: 'Precision heavy machinery positioning, blast furnace & DRI kiln erections, Electric Arc Furnaces (EAF), continuous casting machines, rebar/wire rod rolling mills, EOT crane girders, and high-capacity industrial ducting networks.'
   },
   {
+    slug: 'oil-refineries-petrochemicals',
     title: 'Oil Refineries & Petrochemicals',
     scope: 'Shop and field fabrication of metallic (CS/SS/Alloy) and non-metallic (FRP/GRP/HDPE) process piping, mobile service tower installations, cross-country/in-plant pipelines, and API 650 storage vessel works conforming to ASME/API codes.'
   },
   {
+    slug: 'thermal-power-captive-utilities',
     title: 'Thermal Power & Captive Utilities',
     scope: 'Mechanical installation for power generation units, boiler pressure parts and casings, heavy air/flue gas ducting, steam turbine auxiliaries, cooling water headers, and high-integrity utility piping networks.'
   },
   {
+    slug: 'wind-renewable-energy',
     title: 'Wind & Renewable Energy',
     scope: 'Heavy-lift crane rigging, mechanical assembly, and torque-controlled erection of Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and mechanical balance-of-plant (BOP) packages.'
   },
   {
+    slug: 'process-industries',
     title: 'Process Industries (Sugar, Fertilizer & MDF)',
     scope: 'Specialized pressure vessel assembly, digester dome construction, API storage tank erection, corrosive non-metallic piping networks, and continuous process equipment installation and O&M.'
   }
@@ -158,8 +164,8 @@ export default function HomePage() {
                 WHAT MATTERS.
               </h1>
 
-              <p className="text-white/55 text-[13px] leading-relaxed max-w-md mb-10">
-                DU-Astral Construction is a leading EPC and infrastructure company delivering end-to-end engineering solutions across industries.
+              <p className="text-white/70 text-[13px] leading-relaxed max-w-lg mb-10">
+                DU-Astral Construction &amp; Maintenance Pvt Ltd is an industrial engineering and plant maintenance company delivering specialized mechanical, piping, structural steel, electrical, and turnaround solutions across India.
               </p>
 
               {/* CTAs */}
@@ -251,16 +257,16 @@ export default function HomePage() {
             </Link>
 
             {/* Stats row */}
-            <div className="grid grid-cols-4 gap-4 mt-14 pt-8 border-t border-[#e8e8e8]">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-14 pt-8 border-t border-[#e8e8e8]">
               {[
-                { val: '18+', label: 'Years of Experience', icon: '⏱' },
-                { val: '1000+', label: 'Projects Completed', icon: '✓' },
-                { val: '25+', label: 'Industries Served', icon: '◈' },
-                { val: '5M+', label: 'Safe Manhours', icon: '⬡' },
+                { val: '2022', label: 'Incorporated', icon: '◈' },
+                { val: '15+ Years', label: 'Average Team Experience', icon: '⏱' },
+                { val: 'ASME | AWS', label: 'Certified Standards', icon: '✓' },
+                { val: '24/7', label: 'Shutdown & Rapid Response', icon: '⬡' },
               ].map((s, i) => (
                 <div key={i} className="flex flex-col">
                   <span className="text-[#F8991C] text-[18px] font-black mb-0.5">{s.icon}</span>
-                  <span className="text-[#111] font-black text-[20px] leading-none mb-1">{s.val}</span>
+                  <span className="text-[#111] font-black text-[18px] leading-tight mb-1">{s.val}</span>
                   <span className="text-[#888] text-[10px] leading-tight font-medium">{s.label}</span>
                 </div>
               ))}
@@ -385,7 +391,11 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {detailedIndustriesData.map((ind, i) => (
-              <div key={i} className="bg-white border border-zinc-200 p-8 flex flex-col justify-between group hover:border-[#F8991C] hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <Link
+                key={i}
+                href={`/industries/${ind.slug}`}
+                className="bg-white border border-zinc-200 p-8 flex flex-col justify-between group hover:border-[#F8991C] hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+              >
                 <div>
                   <div className="flex justify-between items-start mb-6">
                     <span className="text-zinc-200 font-black text-[36px] leading-none group-hover:text-[#F8991C]/20 transition-colors">
@@ -395,7 +405,7 @@ export default function HomePage() {
                       north_east
                     </span>
                   </div>
-                  <h3 className="font-black text-[18px] text-[#111] uppercase tracking-tight leading-tight mb-6">
+                  <h3 className="font-black text-[18px] text-[#111] uppercase tracking-tight leading-tight mb-6 group-hover:text-[#F8991C] transition-colors">
                     {ind.title}
                   </h3>
                   <div className="space-y-2">
@@ -407,8 +417,13 @@ export default function HomePage() {
                     </p>
                   </div>
                 </div>
-                <div className="w-8 h-[3px] bg-zinc-200 mt-10 group-hover:bg-[#F8991C] group-hover:w-16 transition-all duration-300" />
-              </div>
+                <div className="flex items-center justify-between mt-10">
+                  <div className="w-8 h-[3px] bg-zinc-200 group-hover:bg-[#F8991C] group-hover:w-16 transition-all duration-300" />
+                  <span className="text-[10px] font-black tracking-[0.15em] uppercase text-zinc-400 group-hover:text-[#111] transition-colors">
+                    EXPLORE SECTOR →
+                  </span>
+                </div>
+              </Link>
             ))}
           </div>
 

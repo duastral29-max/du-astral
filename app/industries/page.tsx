@@ -10,6 +10,7 @@ export const metadata: Metadata = {
 const industries = [
   {
     id: '01',
+    slug: 'cement-mineral-processing',
     name: 'Cement & Mineral Processing',
     img: '/svc-cement.png',
     desc: 'Turnkey mechanical erection, rotary kiln installations, multi-stage preheater towers, vertical roller mills (VRMs), clinker grinding units, and heavy equipment alignment for greenfield plants, modernizations, capacity expansions, and 24/7 shutdown turnarounds.',
@@ -23,6 +24,7 @@ const industries = [
   },
   {
     id: '02',
+    slug: 'steel-aluminium-heavy-metals',
     name: 'Steel, Aluminium & Heavy Metals',
     img: '/svc-steel.png',
     desc: 'Heavy-duty mechanical construction, precision machinery positioning, blast furnace & DRI kiln erections, Electric Arc Furnaces (EAF), rebar/wire rod rolling mills, and high-capacity industrial ducting networks for integrated metal complexes.',
@@ -36,6 +38,7 @@ const industries = [
   },
   {
     id: '03',
+    slug: 'oil-refineries-petrochemicals',
     name: 'Oil Refineries & Petrochemicals',
     img: '/ind-refinery.png',
     desc: 'Shop and field fabrication of metallic (CS, SS, Alloy) and non-metallic (FRP, GRP, HDPE) process piping, mobile service tower installations, cross-country/in-plant pipelines, and API 650 storage vessel mechanical works conforming to ASME/API standards.',
@@ -49,6 +52,7 @@ const industries = [
   },
   {
     id: '04',
+    slug: 'thermal-power-captive-utilities',
     name: 'Thermal Power & Captive Utilities',
     img: '/ind-power.png',
     desc: 'Complete mechanical installation for thermal and captive power generation units—covering boiler pressure parts, heavy structural casings, flue gas ducting, steam turbine auxiliaries, cooling water headers, and utility piping networks.',
@@ -62,6 +66,7 @@ const industries = [
   },
   {
     id: '05',
+    slug: 'wind-renewable-energy',
     name: 'Wind & Renewable Energy',
     img: '/svc-renewable.png',
     desc: 'Heavy-lift crane rigging, torque-controlled assembly, and mechanical erection of utility-scale Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Systems (WHRP), and mechanical balance-of-plant (BOP) packages.',
@@ -75,6 +80,7 @@ const industries = [
   },
   {
     id: '06',
+    slug: 'process-industries',
     name: 'Process Industries (Sugar, Fertilizer & MDF)',
     img: '/svc-piping.png',
     desc: 'Specialized pressure vessel assembly, digester dome construction, API storage tank erection, corrosive non-metallic (FRP/GRP/HDPE) piping networks, and continuous process equipment installation and O&M.',
@@ -133,10 +139,15 @@ export default function IndustriesPage() {
                   <span className="text-[#F8991C] text-[10px] font-black tracking-[0.25em] uppercase block mb-3">SECTOR {ind.id}</span>
                   <h2 className="font-black uppercase text-[#111] text-[24px] leading-tight tracking-tight mb-5">{ind.name}</h2>
                   <p className="text-[#666] text-[13px] leading-[1.8] mb-6">{ind.desc}</p>
-                  <Link href="/contact" className="inline-flex items-center gap-2 text-[#111] font-black text-[11px] tracking-[0.2em] uppercase border-b-2 border-[#111] pb-1 hover:text-[#F8991C] hover:border-[#F8991C] transition-colors self-start">
-                    ENQUIRE NOW
-                    <svg width="14" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>
-                  </Link>
+                  <div className="flex flex-wrap gap-6">
+                    <Link href={`/industries/${ind.slug}`} className="inline-flex items-center gap-2 text-[#111] font-black text-[11px] tracking-[0.2em] uppercase border-b-2 border-[#111] pb-1 hover:text-[#F8991C] hover:border-[#F8991C] transition-colors self-start">
+                      EXPLORE SECTOR
+                      <svg width="14" height="10" viewBox="0 0 14 10" fill="none"><path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"/></svg>
+                    </Link>
+                    <Link href="/contact" className="inline-flex items-center gap-2 text-[#888] font-black text-[11px] tracking-[0.2em] uppercase border-b-2 border-transparent pb-1 hover:text-[#F8991C] transition-colors self-start">
+                      ENQUIRE NOW
+                    </Link>
+                  </div>
                 </div>
 
                 {/* Scope */}

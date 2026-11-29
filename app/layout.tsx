@@ -6,16 +6,29 @@ import Loader from "@/components/Loader";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | DU-Astral Construction",
-    default: "DU-Astral | Engineering Excellence",
+    template: "%s | DU-Astral Construction & Maintenance Pvt Ltd",
+    default: "DU-Astral Construction & Maintenance Pvt Ltd | Heavy Industrial, Cement & Steel Contractors India",
   },
   description:
-    "DU-Astral Construction — Leading EPC company delivering end-to-end engineering solutions across refineries, steel, power, and petrochemical industries.",
-  keywords: ["EPC", "construction", "engineering", "industrial", "refinery", "steel plant", "power plant"],
+    "DU-Astral delivers heavy mechanical erection, piping, structural steel, and plant shutdown maintenance for cement, steel, oil & gas, and heavy industries across India.",
+  keywords: [
+    "cement plant contractors India",
+    "steel plant mechanical erection",
+    "rotary kilns",
+    "VRMs",
+    "blast furnaces",
+    "rolling mills",
+    "structural steel fabrication",
+    "industrial piping",
+    "plant shutdown maintenance",
+    "oil and gas",
+    "power plant",
+  ],
   openGraph: {
     type: "website",
-    title: "DU-Astral | Engineering Excellence",
-    description: "Built on precision. Delivered with pride.",
+    title: "DU-Astral Construction & Maintenance Pvt Ltd | Heavy Industrial, Cement & Steel Contractors India",
+    description:
+      "DU-Astral delivers heavy mechanical erection, piping, structural steel, and plant shutdown maintenance for cement, steel, oil & gas, and heavy industries across India.",
   },
 };
 
