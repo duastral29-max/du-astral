@@ -91,12 +91,12 @@ export default function Footer() {
             {
               heading: 'INDUSTRIES',
               links: [
-                { label: 'Cement & Mineral Processing', href: '/industries' },
-                { label: 'Steel, Aluminium & Heavy Metals', href: '/industries' },
-                { label: 'Oil Refineries & Petrochemicals', href: '/industries' },
-                { label: 'Thermal Power & Captive Utilities', href: '/industries' },
-                { label: 'Wind & Renewable Energy', href: '/industries' },
-                { label: 'Process Industries (Sugar, Fertilizer & MDF)', href: '/industries' },
+                { label: 'Cement & Mineral Processing', href: '/industries/cement-mineral-processing' },
+                { label: 'Steel, Aluminium & Heavy Metals', href: '/industries/steel-aluminium-heavy-metals' },
+                { label: 'Wind & Renewable Energy', href: '/industries/wind-renewable-energy' },
+                { label: 'Oil Refineries & Petrochemicals', href: '/industries/oil-refineries-petrochemicals' },
+                { label: 'Thermal Power & Captive Utilities', href: '/industries/thermal-power-captive-utilities' },
+                { label: 'Process Industries (Sugar, Fertilizer & MDF)', href: '/industries/process-industries' },
               ],
             },
             {

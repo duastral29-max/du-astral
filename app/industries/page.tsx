@@ -38,6 +38,20 @@ const industries = [
   },
   {
     id: '03',
+    slug: 'wind-renewable-energy',
+    name: 'Wind & Renewable Energy',
+    img: '/svc-renewable.png',
+    desc: 'Heavy-lift crane rigging, torque-controlled assembly, and mechanical erection of utility-scale Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Systems (WHRP), and mechanical balance-of-plant (BOP) packages.',
+    scope: [
+      'WTG nacelle, hub & rotor erection',
+      'Hybrid concrete tower post-tensioning',
+      'Waste Heat Recovery Plants (WHRP)',
+      'Hydraulic & lube oil BOP systems',
+      'Utility-scale wind farm mobilization',
+    ],
+  },
+  {
+    id: '04',
     slug: 'oil-refineries-petrochemicals',
     name: 'Oil Refineries & Petrochemicals',
     img: '/ind-refinery.png',
@@ -51,7 +65,7 @@ const industries = [
     ],
   },
   {
-    id: '04',
+    id: '05',
     slug: 'thermal-power-captive-utilities',
     name: 'Thermal Power & Captive Utilities',
     img: '/ind-power.png',
@@ -62,20 +76,6 @@ const industries = [
       'Flue gas ducting & exhaust stacks',
       'Cooling water & utility piping headers',
       'Long-term O&M & shutdown support',
-    ],
-  },
-  {
-    id: '05',
-    slug: 'wind-renewable-energy',
-    name: 'Wind & Renewable Energy',
-    img: '/svc-renewable.png',
-    desc: 'Heavy-lift crane rigging, torque-controlled assembly, and mechanical erection of utility-scale Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Systems (WHRP), and mechanical balance-of-plant (BOP) packages.',
-    scope: [
-      'WTG nacelle, hub & rotor erection',
-      'Hybrid concrete tower post-tensioning',
-      'Waste Heat Recovery Plants (WHRP)',
-      'Hydraulic & lube oil BOP systems',
-      'Utility-scale wind farm mobilization',
     ],
   },
   {

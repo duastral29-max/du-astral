@@ -84,6 +84,11 @@ const detailedIndustriesData = [
     scope: 'Precision heavy machinery positioning, blast furnace & DRI kiln erections, Electric Arc Furnaces (EAF), continuous casting machines, rebar/wire rod rolling mills, EOT crane girders, and high-capacity industrial ducting networks.'
   },
   {
+    slug: 'wind-renewable-energy',
+    title: 'Wind & Renewable Energy',
+    scope: 'Heavy-lift crane rigging, mechanical assembly, and torque-controlled erection of Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and mechanical balance-of-plant (BOP) packages.'
+  },
+  {
     slug: 'oil-refineries-petrochemicals',
     title: 'Oil Refineries & Petrochemicals',
     scope: 'Shop and field fabrication of metallic (CS/SS/Alloy) and non-metallic (FRP/GRP/HDPE) process piping, mobile service tower installations, cross-country/in-plant pipelines, and API 650 storage vessel works conforming to ASME/API codes.'
@@ -92,11 +97,6 @@ const detailedIndustriesData = [
     slug: 'thermal-power-captive-utilities',
     title: 'Thermal Power & Captive Utilities',
     scope: 'Mechanical installation for power generation units, boiler pressure parts and casings, heavy air/flue gas ducting, steam turbine auxiliaries, cooling water headers, and high-integrity utility piping networks.'
-  },
-  {
-    slug: 'wind-renewable-energy',
-    title: 'Wind & Renewable Energy',
-    scope: 'Heavy-lift crane rigging, mechanical assembly, and torque-controlled erection of Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and mechanical balance-of-plant (BOP) packages.'
   },
   {
     slug: 'process-industries',
