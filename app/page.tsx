@@ -7,38 +7,38 @@ const coreServicesData = [
   {
     id: '01',
     title: 'Mechanical Erection & Equipment Installation',
-    desc: 'Precision erection and installation of heavy plant machinery and critical process equipment.',
-    tags: ['Rotary Kilns & VRMs', 'Turbines & Mill Drives', 'Heavy Alignment', 'Material Handling'],
+    desc: 'End-to-end precision erection, heavy rigging, and laser-guided alignment of critical plant machinery—including rotary kilns, vertical roller mills, ball mills, steam/gas turbines, and high-tonnage material handling systems.',
+    tags: ['Rotary Kilns & VRMs', 'Turbines & Mill Drives', 'Laser Alignment', 'Material Handling'],
   },
   {
     id: '02',
     title: 'Heavy Industrial Structural Steel Fabrication & Erection',
-    desc: 'Complete structural steel fabrication and site erection services.',
-    tags: ['Plant Buildings & Sheds', 'Pipe Racks & Platforms', 'Heavy Crane Girders', 'AISC / ASME Execution'],
+    desc: 'Full-scope structural engineering from shop detailing, heavy plate fabrication, and SA 2.5 blasting/painting to field erection of plant buildings, multi-tier pipe racks, EOT crane girders, hoppers, and silos per IS 800, ASME & AISC.',
+    tags: ['Plant Buildings & Sheds', 'Pipe Racks & Platforms', 'Heavy Crane Girders', 'IS 800 / ASME / AISC'],
   },
   {
     id: '03',
     title: 'Industrial Piping Systems (Fabrication & Erection)',
-    desc: 'Metallic (CS, SS, Alloy) and Non-Metallic (FRP, GRP, HDPE, PVC/CPVC, PP) piping systems.',
+    desc: 'Complete isometric detailing, shop spooling, and field erection of Metallic (Carbon Steel, Stainless Steel, Alloy Steel) and Non-Metallic (FRP, GRP, HDPE, PVC/CPVC, PP) piping networks with 100% NDT and hydro-testing.',
     tags: ['Metallic (CS/SS/Alloy)', 'Non-Metallic (FRP/GRP/HDPE)', 'Hydro & Pneumatic Testing', 'NDT Inspections'],
   },
   {
     id: '04',
     title: 'Wind Turbine Erection & Renewable Energy Balance-of-Plant',
-    desc: 'WTG erection, hybrid concrete towers, WHRP, and mechanical BOP packages.',
-    tags: ['WTG Nacelle & Rotor Erection', 'Hybrid Concrete Towers', 'WHRP Integration', 'Mechanical BOP'],
+    desc: 'Heavy-lift crane rigging, torque-controlled fastening, and mechanical assembly for utility-scale Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and mechanical BOP packages.',
+    tags: ['WTG Nacelle & Rotor', 'Hybrid Concrete Towers', 'WHRP Integration', 'Mechanical BOP'],
   },
   {
     id: '05',
     title: 'Specialized Mechanical Execution & Manpower Support',
-    desc: 'Plant shutdowns, overhauls, and skilled manpower deployment.',
+    desc: 'Rapid 24/7 mobilization of certified 6G/TIG/MIG welders, master riggers, millwright fitters, and QA/QC inspectors for annual plant shutdowns, emergency turnarounds, equipment overhauls, and capacity debottlenecking.',
     tags: ['24/7 Emergency Shutdowns', 'Certified 6G Welders & Riggers', 'Plant Overhauls', 'Capacity Upgrades'],
   },
   {
     id: '06',
     title: 'Operation & Maintenance (O&M)',
-    desc: 'Routine, predictive, breakdown support, and long-term O&M contracts.',
-    tags: ['Routine Maintenance', 'Predictive Condition Monitoring', 'Breakdown Repair Support', 'Long-Term O&M Contracts'],
+    desc: 'Comprehensive plant reliability services covering routine preventive maintenance, predictive condition monitoring (vibration & thermal analysis), 24/7 breakdown recovery, and turnkey multi-year O&M / AMC contracts.',
+    tags: ['Routine Maintenance', 'Predictive Monitoring', 'Breakdown Support', 'Long-Term O&M Contracts'],
   },
 ];
 
@@ -69,27 +69,27 @@ const locationsData = [
 const detailedIndustriesData = [
   {
     title: 'Cement & Mineral Processing',
-    scope: 'Mechanical erection, rotary kiln installations, preheaters, clinker grinding units, and heavy equipment alignment for greenfield plants, modernizations, and capacity expansions.'
+    scope: 'Turnkey mechanical erection of rotary kilns, multi-stage preheater towers, vertical roller mills (VRMs), ball mills, clinker coolers, and bulk material handling systems—supporting greenfield plants, modernizations, and 24/7 shutdown turnarounds.'
   },
   {
     title: 'Steel, Aluminium & Heavy Metals',
-    scope: 'Heavy machinery positioning, blast furnace erections, sponge iron plants, rebar mills, and industrial mill mechanical installations.'
+    scope: 'Precision heavy machinery positioning, blast furnace & DRI kiln erections, Electric Arc Furnaces (EAF), continuous casting machines, rebar/wire rod rolling mills, EOT crane girders, and high-capacity industrial ducting networks.'
   },
   {
     title: 'Oil Refineries & Petrochemicals',
-    scope: 'Metallic & non-metallic process piping pre-fabrication, mobile service tower installations, cross-country/in-plant pipelines, and storage vessel mechanical works conforming to ASME/API standards.'
+    scope: 'Shop and field fabrication of metallic (CS/SS/Alloy) and non-metallic (FRP/GRP/HDPE) process piping, mobile service tower installations, cross-country/in-plant pipelines, and API 650 storage vessel works conforming to ASME/API codes.'
   },
   {
     title: 'Thermal Power & Captive Utilities',
-    scope: 'Mechanical installation for power generation units, boiler components, ducting, heavy equipment, and utility piping networks.'
+    scope: 'Mechanical installation for power generation units, boiler pressure parts and casings, heavy air/flue gas ducting, steam turbine auxiliaries, cooling water headers, and high-integrity utility piping networks.'
   },
   {
     title: 'Wind & Renewable Energy',
-    scope: 'Assembly, heavy lifting, and mechanical erection of Wind Turbine Generators (WTGs), hybrid concrete towers, waste heat recovery systems (WHRP), and mechanical balance-of-plant packages.'
+    scope: 'Heavy-lift crane rigging, mechanical assembly, and torque-controlled erection of Wind Turbine Generators (WTGs), hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and mechanical balance-of-plant (BOP) packages.'
   },
   {
     title: 'Process Industries (Sugar, Fertilizer & MDF)',
-    scope: 'Specialized vessel assembly, digester dome construction, tank erection, and process equipment mechanical installation.'
+    scope: 'Specialized pressure vessel assembly, digester dome construction, API storage tank erection, corrosive non-metallic piping networks, and continuous process equipment installation and O&M.'
   }
 ];
 
@@ -439,39 +439,45 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* 3x2 Grid — condensed cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 border border-[#e8e8e8]">
+          {/* 3x2 Grid — separated distinct cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {coreServicesData.map((service, i) => (
               <div
                 key={i}
-                className={`p-8 border-r border-b border-[#e8e8e8] flex flex-col group hover:bg-[#F8991C]/5 transition-all duration-300 ${
-                  i % 3 === 2 ? 'lg:border-r-0' : ''
-                } ${
-                  i >= 3 ? 'md:border-b-0' : ''
-                }`}
+                className="bg-[#FAF9F6] border border-zinc-200 p-8 flex flex-col justify-between group hover:bg-white hover:border-[#F8991C] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden"
               >
-                {/* Number + title */}
-                <div className="flex items-start gap-4 mb-5">
-                  <span className="text-[#F8991C] font-black text-[32px] leading-none opacity-30 group-hover:opacity-60 transition-opacity flex-shrink-0">
-                    {service.id}
-                  </span>
-                  <h3 className="font-black text-[15px] text-[#111] uppercase tracking-tight leading-snug mt-1">
+                {/* Top accent bar */}
+                <div className="absolute top-0 left-0 right-0 h-1 bg-zinc-200 group-hover:bg-[#F8991C] transition-colors duration-300" />
+
+                <div>
+                  {/* Number + badge */}
+                  <div className="flex items-center justify-between mb-6 pt-1">
+                    <span className="text-[#F8991C] font-black text-[36px] leading-none opacity-40 group-hover:opacity-100 transition-opacity">
+                      {service.id}
+                    </span>
+                    <span className="text-[9px] font-black tracking-[0.2em] uppercase text-zinc-400 border border-zinc-200 px-2.5 py-1 bg-white group-hover:border-[#F8991C]/40 group-hover:text-[#F8991C] transition-colors">
+                      CORE SERVICE
+                    </span>
+                  </div>
+
+                  {/* Title */}
+                  <h3 className="font-black text-[16px] text-[#111] uppercase tracking-tight leading-snug mb-4">
                     {service.title}
                   </h3>
+
+                  {/* Divider */}
+                  <div className="w-8 h-[2px] bg-[#F8991C] mb-5 group-hover:w-14 transition-all duration-300" />
+
+                  {/* Description */}
+                  <p className="text-zinc-600 text-[13px] leading-[1.75] mb-6">
+                    {service.desc}
+                  </p>
                 </div>
 
-                {/* Divider */}
-                <div className="w-8 h-[2px] bg-[#F8991C] mb-5" />
-
-                {/* Short description */}
-                <p className="text-zinc-600 text-[13px] leading-[1.75] mb-6 flex-1">
-                  {service.desc}
-                </p>
-
                 {/* Scope tags */}
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 pt-4 border-t border-zinc-200/80">
                   {service.tags.map((tag) => (
-                    <span key={tag} className="text-[10px] font-black tracking-[0.08em] uppercase text-[#555] bg-zinc-100 px-2.5 py-1 border border-zinc-200 group-hover:border-[#F8991C]/30 transition-colors">
+                    <span key={tag} className="text-[10px] font-black tracking-[0.06em] uppercase text-[#555] bg-white px-2.5 py-1 border border-zinc-200 group-hover:border-[#F8991C]/30 transition-colors">
                       {tag}
                     </span>
                   ))}

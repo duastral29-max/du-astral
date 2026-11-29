@@ -11,7 +11,7 @@ const services = [
   {
     id: '01',
     title: 'Mechanical Erection & Equipment Installation',
-    desc: 'Precision erection and installation of heavy plant machinery and critical process equipment.',
+    desc: 'We deliver end-to-end mechanical erection, heavy-lift rigging, laser-guided equipment alignment, and commissioning support for rotary kilns, vertical roller mills, turbines, and heavy process machinery across cement, steel, and power plants.',
     img: '/svc-cement.png',
     bullets: [
       {
@@ -20,18 +20,22 @@ const services = [
       },
       {
         subtitle: 'Material Handling & Processing Systems',
-        detail: 'Assembly and precision positioning of heavy crushers, clinker coolers, bucket elevators, deep bucket conveyors, and bag filter systems.',
+        detail: 'Assembly and precision positioning of heavy crushers, clinker coolers, bucket elevators, deep bucket conveyors, apron feeders, and bag filter systems.',
       },
       {
         subtitle: 'Plant Modernization & Capacity Expansion',
-        detail: 'Retrofitting existing production lines, debottlenecking, equipment upgrades, and Waste Heat Recovery Plant (WHRP) integration.',
+        detail: 'Retrofitting existing production lines, debottlenecking, equipment upgrades, and Waste Heat Recovery Plant (WHRP) integration with minimal downtime.',
+      },
+      {
+        subtitle: 'Precision Alignment & Commissioning',
+        detail: 'Optical and laser shaft alignment, grouting, cold/hot alignment checks, trial runs, and mechanical load-testing prior to handover.',
       },
     ],
   },
   {
     id: '02',
     title: 'Heavy Industrial Structural Steel Fabrication & Erection',
-    desc: 'Complete structural steel fabrication and site erection services.',
+    desc: 'Full-scope structural engineering—from shop detailing, heavy plate fabrication, and SA 2.5 surface treatment to site transportation and precision heavy-lift erection in strict compliance with IS 800 / IS 808 (BIS), ASME, and AISC codes.',
     img: '/svc-structural.png',
     bullets: [
       {
@@ -46,12 +50,16 @@ const services = [
         subtitle: 'Heavy Girders, Columns & Silo Framing',
         detail: 'Workshop fabrication and field assembly of high-tonnage EOT crane girders, box columns, raw material hoppers, clinker silos, and spatial frames.',
       },
+      {
+        subtitle: 'Surface Treatment & 100% NDT',
+        detail: 'SA 2.5 shot/grit blasting, multi-coat anti-corrosive industrial painting, and 100% joint NDT (RT/UT/MPT/LPT) by certified QA/QC inspectors.',
+      },
     ],
   },
   {
     id: '03',
     title: 'Industrial Piping Systems (Fabrication & Erection)',
-    desc: 'Metallic (CS, SS, Alloy) and Non-Metallic (FRP, GRP, HDPE, PVC/CPVC, PP) piping systems.',
+    desc: 'Complete metallic (Carbon Steel, Stainless Steel, Alloy Steel) and non-metallic (FRP, GRP, HDPE, PVC/CPVC, PP) industrial piping solutions—from isometric detailing and shop spooling to field fit-up, NDT testing, and system pre-commissioning.',
     img: '/svc-piping.png',
     bullets: [
       {
@@ -66,12 +74,16 @@ const services = [
         subtitle: 'Testing & Pre-Commissioning Support',
         detail: 'Hydro-testing, pneumatic testing, line flushing, chemical cleaning, and 100% joint NDT inspections to ensure leak-free plant startups.',
       },
+      {
+        subtitle: 'Valve Stations, Supports & Insulation',
+        detail: 'Installation of control valves, spring hangers, expansion bellows, pipe shoes, and thermal/acoustic insulation coordination.',
+      },
     ],
   },
   {
     id: '04',
     title: 'Wind Turbine Erection & Renewable Energy Balance-of-Plant',
-    desc: 'WTG erection, hybrid concrete towers, WHRP, and mechanical BOP packages.',
+    desc: 'We specialize in heavy-lift crane rigging, mechanical assembly, and site erection for utility-scale onshore wind farms, hybrid concrete towers, Waste Heat Recovery Plants (WHRP), and industrial clean-energy balance-of-plant packages.',
     img: '/svc-renewable.png',
     bullets: [
       {
@@ -83,15 +95,19 @@ const services = [
         detail: 'Specialized segment alignment, jointing, and post-tensioning execution for high-capacity hybrid concrete wind turbine towers.',
       },
       {
-        subtitle: 'Waste Heat Recovery Systems (WHRP) & Mechanical BOP',
-        detail: 'Turnkey mechanical assembly of boiler casings, heat exchangers, hydraulic power packs, lube oil piping, cooling networks, and structural bases.',
+        subtitle: 'Waste Heat Recovery Systems (WHRP)',
+        detail: 'Turnkey mechanical assembly of boiler casings, heat exchangers, economizers, and high-temperature ducting to capture waste thermal energy.',
+      },
+      {
+        subtitle: 'Mechanical Balance-of-Plant (BOP)',
+        detail: 'Erection of auxiliary mechanical networks, including hydraulic power packs, lube oil piping, cooling water systems, and structural bases.',
       },
     ],
   },
   {
     id: '05',
     title: 'Specialized Mechanical Execution & Manpower Support',
-    desc: 'Plant shutdowns, overhauls, and skilled manpower deployment.',
+    desc: 'Rapid 24/7 mobilization of battle-tested, certified technical workforces, heavy rigging equipment, and specialized tooling for annual plant shutdowns, emergency turnarounds, equipment overhauls, and capacity debottlenecking.',
     img: '/svc-steel.png',
     bullets: [
       {
@@ -106,12 +122,16 @@ const services = [
         subtitle: 'Plant Overhauls & Renovation',
         detail: 'Specialized mechanical overhauls, debottlenecking, equipment refurbishment, and field modifications for continuous industrial facilities.',
       },
+      {
+        subtitle: 'Heavy Rigging & Crane Coordination',
+        detail: 'Engineered lift plans, tandem crane operations, jacking and skidding, and safe positioning of oversized industrial modules.',
+      },
     ],
   },
   {
     id: '06',
     title: 'Operation & Maintenance (O&M)',
-    desc: 'Routine, predictive, breakdown support, and long-term O&M contracts.',
+    desc: 'Comprehensive operation and maintenance support for industrial plants, including routine preventive maintenance, predictive condition monitoring, 24/7 breakdown recovery, and long-term O&M contracts to ensure optimal plant reliability.',
     img: '/svc-om.png',
     bullets: [
       {
@@ -123,8 +143,12 @@ const services = [
         detail: 'Vibration analysis, thermal imaging, laser alignment, and condition-based monitoring to detect and rectify equipment anomalies before failures occur.',
       },
       {
-        subtitle: 'Breakdown Support & Long-Term O&M Contracts',
-        detail: 'Rapid 24/7 emergency repair response and turnkey multi-year Operation & Maintenance contracts to lower operational risk and optimize asset performance.',
+        subtitle: 'Breakdown Support & Emergency Repairs',
+        detail: 'Rapid 24/7 emergency repair response, spare part replacement, and field machining to minimize unplanned production downtime.',
+      },
+      {
+        subtitle: 'Long-Term O&M & AMC Contracts',
+        detail: 'Turnkey annual and multi-year Operation & Maintenance contracts to lower operational risk, extend asset lifespan, and guarantee plant uptime.',
       },
     ],
   },
@@ -157,13 +181,13 @@ export default function ServicesPage() {
       </header>
 
       {/* ── CAPABILITIES DETAILED LIST ── */}
-      <section className="bg-white py-24">
+      <section className="bg-[#FAF9F6] py-24">
         <div className="max-w-[1440px] mx-auto px-8 lg:px-16">
-          <div className="space-y-0">
-            {services.map((svc, i) => (
+          <div className="space-y-10">
+            {services.map((svc) => (
               <div
                 key={svc.id}
-                className={`border border-[#e8e8e8] mb-0 -mt-px ${i % 2 !== 0 ? 'bg-[#FAFAF8]' : 'bg-white'}`}
+                className="bg-white border border-zinc-200 shadow-sm hover:shadow-lg hover:border-[#F8991C]/60 transition-all duration-300"
               >
                 {/* Top: Image banner with number + title overlay */}
                 <div className="grid grid-cols-12">
@@ -177,7 +201,7 @@ export default function ServicesPage() {
                   </div>
 
                   {/* Title + desc */}
-                  <div className="col-span-12 lg:col-span-8 p-10 lg:p-12 flex flex-col justify-center border-l border-[#e8e8e8]">
+                  <div className="col-span-12 lg:col-span-8 p-10 lg:p-12 flex flex-col justify-center lg:border-l border-zinc-200">
                     <span className="text-[#F8991C] text-[10px] font-black tracking-[0.25em] uppercase block mb-3">CAPABILITY {svc.id}</span>
                     <h2 className="font-black uppercase text-[#111] leading-tight tracking-tight mb-5" style={{ fontSize: 'clamp(20px, 2.2vw, 30px)' }}>
                       {svc.title}
@@ -188,16 +212,16 @@ export default function ServicesPage() {
                   </div>
                 </div>
 
-                {/* Bottom: Detailed bullet grid */}
-                <div className="border-t border-[#e8e8e8]">
-                  <div className={`grid grid-cols-1 md:grid-cols-2 ${svc.bullets.length >= 4 ? 'lg:grid-cols-4' : svc.bullets.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'}`}>
+                {/* Bottom: Detailed bullet grid — separated distinct cards */}
+                <div className="border-t border-zinc-200 bg-[#FAF9F6] p-6 lg:p-8">
+                  <div className={`grid grid-cols-1 md:grid-cols-2 ${svc.bullets.length >= 4 ? 'lg:grid-cols-4' : svc.bullets.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'} gap-5`}>
                     {svc.bullets.map((bullet, j) => (
                       <div
                         key={j}
-                        className="p-8 border-r border-b border-[#e8e8e8] last:border-r-0 group hover:bg-[#F8991C]/5 transition-colors duration-200"
+                        className="bg-white border border-zinc-200 p-6 group hover:border-[#F8991C] hover:shadow-md transition-all duration-200 flex flex-col"
                       >
                         {/* Orange accent line */}
-                        <div className="w-8 h-[3px] bg-[#F8991C] mb-5" />
+                        <div className="w-8 h-[3px] bg-[#F8991C] mb-4 group-hover:w-12 transition-all duration-200" />
                         <h3 className="font-black text-[#111] text-[12px] tracking-[0.08em] uppercase leading-snug mb-3">
                           {bullet.subtitle}
                         </h3>
@@ -224,18 +248,20 @@ export default function ServicesPage() {
               How We Deliver Excellence
             </h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-0 border border-white/10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { step: '01', title: 'CONSULTATION', desc: 'Understanding your project requirements, scope, site conditions, and timelines in detail.' },
               { step: '02', title: 'PLANNING', desc: 'Detailed execution planning, resource allocation, material coordination, and method statements.' },
               { step: '03', title: 'EXECUTION', desc: 'Mobilization of skilled workforce, tools, and equipment for safe and precise on-site execution.' },
               { step: '04', title: 'HANDOVER & SUPPORT', desc: 'Quality checks, documentation, commissioning support, and structured handover to client teams.' },
             ].map((p) => (
-              <div key={p.step} className="p-10 border-r border-white/10 last:border-r-0 group hover:bg-white/5 transition-colors">
-                <span className="text-[#F8991C] font-black text-[48px] leading-none block mb-5 opacity-40 group-hover:opacity-100 transition-opacity">{p.step}</span>
-                <h3 className="font-black text-[13px] tracking-[0.15em] uppercase text-white mb-3">{p.title}</h3>
-                <p className="text-white/50 text-[12px] leading-[1.7]">{p.desc}</p>
-                <div className="h-[2px] w-8 bg-[#F8991C] mt-6" />
+              <div key={p.step} className="bg-[#161616] border border-white/10 p-8 group hover:border-[#F8991C] hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                  <span className="text-[#F8991C] font-black text-[48px] leading-none block mb-5 opacity-40 group-hover:opacity-100 transition-opacity">{p.step}</span>
+                  <h3 className="font-black text-[13px] tracking-[0.15em] uppercase text-white mb-3">{p.title}</h3>
+                  <p className="text-white/55 text-[12px] leading-[1.7]">{p.desc}</p>
+                </div>
+                <div className="h-[2px] w-8 bg-[#F8991C] mt-6 group-hover:w-14 transition-all duration-300" />
               </div>
             ))}
           </div>
