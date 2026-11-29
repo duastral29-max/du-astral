@@ -519,7 +519,7 @@ export default function HomePage() {
               </span>
               <h2 className="font-black text-[#111] uppercase leading-none tracking-tight"
                 style={{ fontSize: 'clamp(28px, 4.5vw, 54px)' }}>
-                International Operations
+                International Projects
               </h2>
             </div>
             <div className="col-span-12 lg:col-span-4">
