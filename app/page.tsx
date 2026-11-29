@@ -40,6 +40,12 @@ const coreServicesData = [
     desc: 'Comprehensive plant reliability services covering routine preventive maintenance, predictive condition monitoring (vibration & thermal analysis), 24/7 breakdown recovery, and turnkey multi-year O&M / AMC contracts.',
     tags: ['Routine Maintenance', 'Predictive Monitoring', 'Breakdown Support', 'Long-Term O&M Contracts'],
   },
+  {
+    id: '07',
+    title: 'Water & Environmental Infrastructure',
+    desc: 'Turnkey supply, installation, integration, and maintenance for Sewage Treatment Plants (STP), Effluent Treatment Plants (ETP), Reverse Osmosis (RO) units, industrial pumping stations, and heat exchangers.',
+    tags: ['STP & ETP Plants', 'Reverse Osmosis (RO)', 'Industrial Pumping', 'Heat Exchangers'],
+  },
 ];
 
 const locationsData = [

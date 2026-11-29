@@ -85,6 +85,7 @@ export default function Footer() {
                 { label: 'Renewable Energy & WTG Erection', href: '/services' },
                 { label: 'Specialized Shutdowns & Manpower', href: '/services' },
                 { label: 'Operation & Maintenance (O&M)', href: '/services' },
+                { label: 'Water & Environmental Infrastructure', href: '/services' },
               ],
             },
             {

@@ -152,6 +152,22 @@ const services = [
       },
     ],
   },
+  {
+    id: '07',
+    title: 'Water & Environmental Infrastructure',
+    desc: 'Turnkey mechanical supply, installation, integration, and maintenance for industrial water & wastewater treatment plants, pumping stations, filtration systems, and thermal exchange units.',
+    img: '/svc-piping.png',
+    bullets: [
+      {
+        subtitle: 'Water & Wastewater Treatment Operators',
+        detail: 'Turnkey supply, installation, and maintenance for Sewage Treatment Plants (STP), Effluent Treatment Plants (ETP), and Reverse Osmosis (RO) units.',
+      },
+      {
+        subtitle: 'Pumping & Filtration Systems',
+        detail: 'Integration and servicing of high-capacity industrial pumps, multi-grade filtration skids, dosing systems, and heat exchangers.',
+      },
+    ],
+  },
 ];
 
 export default function ServicesPage() {
@@ -196,7 +212,7 @@ export default function ServicesPage() {
                     <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/20" />
                     <div className="absolute inset-0 p-8 flex flex-col justify-between">
                       <span className="text-[#F8991C] font-black text-[64px] leading-none opacity-40">{svc.id}</span>
-                      <span className="text-white/60 text-[10px] font-black tracking-[0.2em] uppercase">CAPABILITY {svc.id} OF 06</span>
+                      <span className="text-white/60 text-[10px] font-black tracking-[0.2em] uppercase">CAPABILITY {svc.id} OF 07</span>
                     </div>
                   </div>
 
