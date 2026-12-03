@@ -92,6 +92,20 @@ const industries = [
       'Preventive & breakdown O&M support',
     ],
   },
+  {
+    id: '07',
+    slug: 'water-environmental-infrastructure',
+    name: 'Water & Environmental Infrastructure',
+    img: '/svc-piping.png',
+    desc: 'Turnkey mechanical supply, installation, integration, and maintenance for Sewage Treatment Plants (STP), Effluent Treatment Plants (ETP), Reverse Osmosis (RO) units, industrial pumping stations, and heat exchangers.',
+    scope: [
+      'Sewage Treatment Plants (STP)',
+      'Effluent Treatment Plants (ETP)',
+      'Reverse Osmosis (RO) units',
+      'Industrial pumping & filtration skids',
+      'Heat exchangers & dosing systems',
+    ],
+  },
 ];
 
 export default function IndustriesPage() {

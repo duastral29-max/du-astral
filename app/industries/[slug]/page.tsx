@@ -141,6 +141,26 @@ const industriesData: IndustryDetail[] = [
     ],
     standards: ['ASME / API', 'IS 800', 'SA 2.5 Blasting', 'ISO 9001 & 45001'],
   },
+  {
+    slug: 'water-environmental-infrastructure',
+    id: '07',
+    name: 'Water & Environmental Infrastructure',
+    seoTitle: 'Water & Environmental Infrastructure | STP, ETP & RO Plant Contractors',
+    seoDescription:
+      'Turnkey supply, installation, and maintenance for Sewage Treatment Plants (STP), Effluent Treatment Plants (ETP), Reverse Osmosis (RO) units, industrial pumps, and heat exchangers.',
+    img: '/svc-piping.png',
+    heroTagline: 'STP, ETP, Reverse Osmosis (RO), Industrial Pumping & Heat Exchangers',
+    overview:
+      'DU-Astral delivers turnkey mechanical supply, installation, integration, and long-term O&M for industrial water and wastewater treatment facilities, pumping stations, filtration systems, and thermal exchange units.',
+    scope: [
+      'Sewage Treatment Plants (STP) & Effluent Treatment Plants (ETP)',
+      'Reverse Osmosis (RO) & demineralization units',
+      'Industrial pumping stations & multi-grade filtration skids',
+      'Heat exchangers, chemical dosing, and piping networks',
+      'Preventive, predictive, and breakdown O&M support',
+    ],
+    standards: ['CPHEEO / PCB', 'ASME / API', 'ISO 9001 & 45001', '24/7 O&M'],
+  },
 ] as IndustryDetail[];
 
 export function generateStaticParams() {
@@ -265,3 +285,4 @@ export default async function IndustryDetailPage({
     </>
   );
 }
+

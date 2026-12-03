@@ -85,7 +85,6 @@ export default function Footer() {
                 { label: 'Renewable Energy & WTG Erection', href: '/services' },
                 { label: 'Specialized Shutdowns & Manpower', href: '/services' },
                 { label: 'Operation & Maintenance (O&M)', href: '/services' },
-                { label: 'Water & Environmental Infrastructure', href: '/services' },
               ],
             },
             {
@@ -97,6 +96,7 @@ export default function Footer() {
                 { label: 'Oil Refineries & Petrochemicals', href: '/industries/oil-refineries-petrochemicals' },
                 { label: 'Thermal Power & Captive Utilities', href: '/industries/thermal-power-captive-utilities' },
                 { label: 'Process Industries (Sugar, Fertilizer & MDF)', href: '/industries/process-industries' },
+                { label: 'Water & Environmental Infrastructure', href: '/industries/water-environmental-infrastructure' },
               ],
             },
             {
