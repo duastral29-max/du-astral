@@ -198,6 +198,18 @@ export default function HomePage() {
           </div>
         </div>
 
+        {/* Bottom-right corner engineering badge */}
+        <div className="absolute bottom-4 right-4 z-20 bg-black/85 backdrop-blur-md border border-[#F8991C]/40 px-4 py-3 flex items-center gap-3 pointer-events-none select-none shadow-lg">
+          <span className="w-2 h-2 rounded-full bg-[#F8991C]" />
+          <div className="flex flex-col">
+            <span className="text-white text-[9px] font-black tracking-[0.2em] uppercase leading-none">
+              ISO 9001 • 45001
+            </span>
+            <span className="text-[#F8991C] text-[8px] font-bold tracking-[0.15em] uppercase mt-1 leading-none">
+              24/7 EPC &amp; O&amp;M
+            </span>
+          </div>
+        </div>
       </header>
 
       {/* ── 2. WHO WE ARE ── */}
