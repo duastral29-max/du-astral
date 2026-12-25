@@ -6,6 +6,10 @@ import Loader from "@/components/Loader";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
+  icons: {
+    icon: "/logo-transparent.png",
+    apple: "/logo-transparent.png",
+  },
   title: {
     template: "%s | DU-Astral Construction & Maintenance Pvt Ltd",
     default: "DU-Astral Construction & Maintenance Pvt Ltd | Heavy Industrial, Cement & Steel Contractors India",
