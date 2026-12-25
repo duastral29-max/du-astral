@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path
+    d="M14 10H29C42.2548 10 53 20.7452 53 34C53 47.2548 42.2548 58 29 58H14V10Z"
+    stroke="#F8991C"
+    stroke-width="6"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M24 20H32C39.732 20 46 26.268 46 34C46 41.732 39.732 48 32 48H24V20Z"
+    stroke="#F8991C"
+    stroke-width="5.5"
+    stroke-linejoin="miter"
+  />
+</svg>
