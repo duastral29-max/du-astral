@@ -120,9 +120,10 @@ export default function Footer() {
               {col.contact ? (
                 <div className="flex flex-col gap-3">
                   <p className="text-[12px] text-white/50 leading-relaxed">
-                    PHE Industrial Area,<br />
-                    Hosur Road, Bengaluru - 560 095,<br />
-                    Karnataka, India
+                    14/129/A, Nisha Manzil,<br />
+                    Kallampara, Perumugham P.O,<br />
+                    Feroke, Kozhikode,<br />
+                    Kerala - 673631, India
                   </p>
                   <a href="tel:+911234567890" className="text-[12px] text-white/60 hover:text-white transition-colors">
                     +91 (0)46 - 67580

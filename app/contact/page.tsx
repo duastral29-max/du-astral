@@ -46,9 +46,10 @@ export default function ContactPage() {
                 <div className="border border-[#e8e8e8] p-6">
                   <span className="text-[10px] font-black tracking-[0.2em] uppercase text-[#aaa] block mb-3">HEAD OFFICE</span>
                   <p className="text-[#555] text-[13px] leading-[1.8]">
-                    PHE Industrial Area,<br />
-                    Hosur Road, Bengaluru - 560 095,<br />
-                    Karnataka, India
+                    14/129/A, Nisha Manzil,<br />
+                    Kallampara, Perumugham P.O,<br />
+                    Feroke, Kozhikode,<br />
+                    Kerala - 673631, India
                   </p>
                 </div>
 
@@ -92,7 +93,7 @@ export default function ContactPage() {
         <div className="relative z-10 max-w-[1440px] mx-auto px-8 lg:px-16">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { city: 'BENGALURU', label: 'HEAD OFFICE', addr: 'PHE Industrial Area, Hosur Road, Bengaluru - 560 095' },
+              { city: 'KOZHIKODE', label: 'HEAD OFFICE', addr: '14/129/A, Nisha Manzil, Kallampara, Perumugham P.O, Feroke, Kozhikode, Kerala - 673631, India' },
               { city: 'MUMBAI', label: 'WEST OFFICE', addr: 'MIDC Industrial Area, Andheri East, Mumbai - 400 093' },
               { city: 'ODISHA', label: 'EAST OFFICE', addr: 'Paradip Industrial Area, Jagatsinghpur, Odisha - 754 142' },
             ].map((office) => (
