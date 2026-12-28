@@ -199,7 +199,7 @@ export default function HomePage() {
         </div>
 
         {/* Bottom-right corner engineering badge */}
-        <div className="absolute bottom-4 right-4 z-20 bg-black/85 backdrop-blur-md border border-[#F8991C]/40 px-4 py-3 flex items-center gap-3 pointer-events-none select-none shadow-lg">
+        <div className="absolute bottom-20 right-4 z-20 bg-black/90 backdrop-blur-md border border-[#F8991C]/40 px-5 py-4 flex items-center gap-3 pointer-events-none select-none shadow-lg">
           <span className="w-2 h-2 rounded-full bg-[#F8991C]" />
           <div className="flex flex-col">
             <span className="text-white text-[9px] font-black tracking-[0.2em] uppercase leading-none">
